@@ -1,0 +1,74 @@
+/* index.css */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#141414;
+    color:#fff;
+    font-family:"Netflix Sans","Helvetica Neue",Helvetica,Arial,sans-serif;
+    overflow-x:hidden;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+ul{
+    list-style:none;
+}
+
+button{
+    border:none;
+    outline:none;
+    cursor:pointer;
+    font-family:inherit;
+}
+
+input{
+    outline:none;
+    border:none;
+    font-family:inherit;
+}
+
+img{
+    display:block;
+    max-width:100%;
+}
+
+#root{
+    width:100%;
+    min-height:100vh;
+    background:#141414;
+}
+
+::-webkit-scrollbar{
+    width:8px;
+    height:8px;
+}
+
+::-webkit-scrollbar-track{
+    background:#141414;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#555;
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#e50914;
+}
+
+::selection{
+    background:#e50914;
+    color:#fff;
+}
